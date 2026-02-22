@@ -1,0 +1,40 @@
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environment
+.env
+.env.*
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage
+coverage/
+htmlcov/
+
+# Local model artifacts
+models/
+*.pkl
+
+# Next.js
+node_modules/
+.next/
+out/
